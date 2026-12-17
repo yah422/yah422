@@ -10,7 +10,7 @@
   
   ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0891b2&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;Créatrice+d'expériences+web+uniques;Toujours+en+quête+d'innovation+✨)
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0891b2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asma-saïdi-698b07297)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0891b2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asma-s-698b07297/)
   [![Email](https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saidiasma422@gmail.com)
   [![Portfolio](https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white)](https://asmadev.netlify.app/)
 
@@ -129,7 +129,7 @@ const asma = {
 <div align="center">
 
 <p>
-  <a href="https://www.linkedin.com/in/asma-saïdi-698b07297" target="_blank">
+  <a href="https://www.linkedin.com/in/asma-s-698b07297/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="50" height="50" alt="LinkedIn" />
   </a>
   <a href="https://github.com/yah422" target="_blank">
@@ -152,7 +152,7 @@ const asma = {
 🌟 **Passionnée par les projets innovants et les défis techniques**
 
 [![Contact](https://img.shields.io/badge/Contactez_moi-0891b2?style=for-the-badge&logo=mail&logoColor=white)](mailto:saidiasma422@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connectons_nous-0891b2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asma-saïdi-698b07297)
+[![LinkedIn](https://img.shields.io/badge/Connectons_nous-0891b2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asma-s-698b07297/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white)](https://asmadev.netlify.app/)
 
 </div>
